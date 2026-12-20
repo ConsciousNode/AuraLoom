@@ -1,0 +1,29 @@
+{
+ "A": {
+  "pass": true,
+  "scheduled": 96,
+  "written": 96,
+  "missing": [],
+  "extra": []
+ },
+ "A_mutant_killed": true,
+ "ctx": {
+  "ctxState": "running",
+  "sampleRate": 44100,
+  "held_game_song_requests": 1384
+ },
+ "B": {
+  "similarity": 0.92,
+  "control_one_bar_shift": 0.213,
+  "control_other_piece": 0.238,
+  "offset_ms": 0,
+  "pass": true,
+  "old_bar_0.6": true
+ },
+ "notes_from_translator": [
+  "space 40: the game's synth has no reverb; ignored",
+  "crunch 10: the game's synth has no grit; ignored",
+  "loudness: the game's synth plays every note at its instrument's level, so per-note loudness is ignored (a quiet ghost note plays at full level)"
+ ],
+ "page_errors": []
+}

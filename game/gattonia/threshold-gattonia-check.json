@@ -1,0 +1,31 @@
+{
+ "A": {
+  "pass": true,
+  "scheduled": 32,
+  "written": 32,
+  "missing": [],
+  "extra": []
+ },
+ "A_mutant_killed": true,
+ "ctx": {
+  "ctxState": "running",
+  "sampleRate": 44100,
+  "held_game_song_requests": 1592
+ },
+ "B": {
+  "similarity": 0.61,
+  "control_one_bar_shift": 0.34,
+  "control_other_piece": 0.242,
+  "offset_ms": 0,
+  "pass": true,
+  "old_bar_0.6": true
+ },
+ "notes_from_translator": [
+  "space 65: the game's synth has no reverb; ignored",
+  "crunch 8: the game's synth has no grit; ignored",
+  "loudness: the game's synth plays every note at its instrument's level, so per-note loudness is ignored (a quiet ghost note plays at full level)",
+  "line 33: glide plays as its first note (the game has no per-note glide)",
+  "line 43: glide plays as its first note (the game has no per-note glide)"
+ ],
+ "page_errors": []
+}
