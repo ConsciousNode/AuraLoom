@@ -1,0 +1,69 @@
+# Cranjis Deals (Gattonia card-table, crew soundtrack)
+# Testsuo, 2026-12-20. For the table that never said who won:
+# now it shuffles, deals, and keeps a straight face.
+# A minor with a raised eyebrow (E major dominant), walking bass,
+# offbeat chord stabs like cards slapped down, melody that bluffs.
+# Written inside Gattonia's instrument: no glides, no reverb, no grit.
+bpm 112
+bars 4
+key A minor
+voice fmLead
+space 0
+crunch 0
+
+# shuffle: hats as riffled cards, kick on the deal, snare on the slap
+5,13,21,29,37,45,53,61  snare 58
+1-64/2              hat 46
+
+# walking bass: Am - Am - Dm - E7, quarter-note steps with a turnaround
+1   pluck A2 3 86 voice=fmBass
+5   pluck C3 3 80 voice=fmBass
+9   pluck E3 3 80 voice=fmBass
+13  pluck G3 3 80 voice=fmBass
+17  pluck A2 3 86 voice=fmBass
+21  pluck E3 3 80 voice=fmBass
+25  pluck F3 3 80 voice=fmBass
+29  pluck E3 3 80 voice=fmBass
+33  pluck D3 3 86 voice=fmBass
+37  pluck F3 3 80 voice=fmBass
+41  pluck A3 3 80 voice=fmBass
+45  pluck C4 3 78 voice=fmBass
+49  pluck E3 3 86 voice=fmBass
+53  pluck G#3 3 80 voice=fmBass
+57  pluck B3 3 80 voice=fmBass
+61  pluck D4 3 78 voice=fmBass
+
+# chord stabs on the offbeats: Am, Am, Dm, E7
+3,11    pluck A3+C4+E4 2 50 voice=fmKeys
+19,27   pluck A3+C4+E4 2 50 voice=fmKeys
+35,43   pluck D4+F4+A4 2 50 voice=fmKeys
+51,59   pluck E4+G#4+B4 2 50 voice=fmKeys
+
+# melody: the bluff. Rises, hesitates, chromatic sidestep, lands smug.
+1   tone E5 3 72
+4   tone C5 2 70
+6   tone A4 2 70
+9   tone B4 3 72
+12  tone C5 2 70
+14  tone D5 3 72
+17  tone E5 4 74
+21  tone D5 2 70
+23  tone C5 2 70
+25  tone B4 2 70
+27  tone G#4 2 70
+29  tone A4 4 72
+33  tone F5 3 72
+36  tone E5 2 70
+38  tone D5 2 70
+41  tone C5 3 72
+44  tone A4 2 70
+46  tone D5 3 72
+49  tone B4 3 72
+52  tone G#4 2 70
+54  tone B4 2 70
+57  tone D5 3 72
+60  tone C5 2 70
+62  tone B4 3 70
+
+# one bell at the end of each hand: somebody won. The table won't say who.
+16,48   pluck A5 4 34 voice=fmBell
