@@ -1,0 +1,151 @@
+# Thirty-Eight Candles, title-ed-part1 (Gattonia title, crew soundtrack)
+# Ed, 2026-12-22. Long cut.
+# game: song title
+bpm 138
+bars 8
+key D dorian
+voice fmLead
+space 0
+crunch 0
+
+1,9,11 kick 88
+5,13 snare 64
+1-16/2 hat 44
+1 pluck D2 3 82 voice=fmBass
+4 pluck D2 2 82 voice=fmBass
+7 pluck D3 2 82 voice=fmBass
+9 pluck A2 2 82 voice=fmBass
+11 pluck A2 2 82 voice=fmBass
+13 pluck C3 2 82 voice=fmBass
+15 pluck E2 2 82 voice=fmBass
+3,11 pluck F4+A4 2 48 voice=fmKeys
+1 tone D5 2 74
+3 tone E5 2 74
+5 tone F5 3 74
+8 tone A5 4 74
+12 tone G5 2 74
+14 tone F5 2 74
+16 tone E5 1 74
+1 pluck D6 2 30 voice=fmBell
+17,25,27 kick 88
+21,29 snare 64
+17-32/2 hat 44
+17 pluck F2 3 82 voice=fmBass
+20 pluck F2 2 82 voice=fmBass
+23 pluck F3 2 82 voice=fmBass
+25 pluck C3 2 82 voice=fmBass
+27 pluck C3 2 82 voice=fmBass
+29 pluck A2 2 82 voice=fmBass
+31 pluck F#2 2 82 voice=fmBass
+19,27 pluck C4+A4 2 48 voice=fmKeys
+17 tone F5 3 74
+20 tone C5 2 74
+22 tone F5 2 74
+24 tone A5 3 74
+27 tone C6 4 74
+31 tone A5 2 74
+33,41,43 kick 88
+37,45 snare 64
+33-48/2 hat 44
+33 pluck G2 3 82 voice=fmBass
+36 pluck G2 2 82 voice=fmBass
+39 pluck G3 2 82 voice=fmBass
+41 pluck D3 2 82 voice=fmBass
+43 pluck D3 2 82 voice=fmBass
+45 pluck B2 2 82 voice=fmBass
+47 pluck G#2 2 82 voice=fmBass
+35,43 pluck D4+B4 2 48 voice=fmKeys
+33 tone B5 3 74
+36 tone A5 2 74
+38 tone G5 3 74
+41 tone D5 2 74
+43 tone G5 2 74
+45 tone B5 4 74
+49,57,59 kick 88
+53,61,63 snare 64
+49-64/2 hat 44
+49 pluck A2 3 82 voice=fmBass
+52 pluck A2 2 82 voice=fmBass
+55 pluck A3 2 82 voice=fmBass
+57 pluck E3 2 82 voice=fmBass
+59 pluck E3 2 82 voice=fmBass
+61 pluck C#3 2 82 voice=fmBass
+63 pluck C#2 2 82 voice=fmBass
+51,59 pluck C#4+E4 2 48 voice=fmKeys
+49 tone A5 3 74
+52 tone E5 2 74
+54 tone C#5 2 74
+56 tone E5 2 74
+58 tone A5 2 74
+60 tone G5 2 74
+62 tone E5 1 74
+63 tone C#5 2 74
+65,73,75 kick 88
+69,77 snare 64
+65-80/2 hat 44
+65 pluck D2 3 82 voice=fmBass
+68 pluck D2 2 82 voice=fmBass
+71 pluck D3 2 82 voice=fmBass
+73 pluck A2 2 82 voice=fmBass
+75 pluck A2 2 82 voice=fmBass
+77 pluck C3 2 82 voice=fmBass
+79 pluck E2 2 82 voice=fmBass
+67,75 pluck F4+A4 2 48 voice=fmKeys
+65 tone D6 3 74
+68 tone C6 2 74
+70 tone A5 3 74
+73 tone F5 2 74
+75 tone G5 2 74
+77 tone A5 4 74
+81,89,91 kick 88
+85,93 snare 64
+81-96/2 hat 44
+81 pluck F2 3 82 voice=fmBass
+84 pluck F2 2 82 voice=fmBass
+87 pluck F3 2 82 voice=fmBass
+89 pluck C3 2 82 voice=fmBass
+91 pluck C3 2 82 voice=fmBass
+93 pluck A2 2 82 voice=fmBass
+95 pluck F#2 2 82 voice=fmBass
+83,91 pluck C4+A4 2 48 voice=fmKeys
+81 tone C6 3 74
+84 tone A5 2 74
+86 tone F5 2 74
+88 tone G5 2 74
+90 tone A5 2 74
+92 tone C6 3 74
+95 tone A5 2 74
+97,105,107 kick 88
+101,109 snare 64
+97-112/2 hat 44
+97 pluck G2 3 82 voice=fmBass
+100 pluck G2 2 82 voice=fmBass
+103 pluck G3 2 82 voice=fmBass
+105 pluck D3 2 82 voice=fmBass
+107 pluck D3 2 82 voice=fmBass
+109 pluck B2 2 82 voice=fmBass
+111 pluck G#2 2 82 voice=fmBass
+99,107 pluck D4+B4 2 48 voice=fmKeys
+97 tone D6 4 74
+101 tone B5 2 74
+103 tone G5 2 74
+105 tone A5 2 74
+107 tone B5 2 74
+109 tone D6 4 74
+113,121,123 kick 88
+117,125,127 snare 64
+113-128/2 hat 44
+113 pluck A2 3 82 voice=fmBass
+116 pluck A2 2 82 voice=fmBass
+119 pluck A3 2 82 voice=fmBass
+121 pluck E3 2 82 voice=fmBass
+123 pluck E3 2 82 voice=fmBass
+125 pluck C#3 2 82 voice=fmBass
+127 pluck C#2 2 82 voice=fmBass
+115,123 pluck C#4+E4 2 48 voice=fmKeys
+113 tone E6 3 74
+116 tone C#6 2 74
+118 tone A5 3 74
+121 tone B5 2 74
+123 tone C#6 2 74
+125 tone E5 4 74
