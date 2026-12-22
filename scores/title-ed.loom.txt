@@ -1,0 +1,83 @@
+# Thirty-Eight Candles (Gattonia title, crew soundtrack)
+# Ed, 2026-12-22, Kham's 38th birthday. 1 and 38 bpm.
+# A cat strutting back into a fortress: D dorian, Dm - F - G - A,
+# the A major at the end kicks the door open and loops you home.
+# game: song title
+bpm 138
+bars 4
+key D dorian
+voice fmLead
+space 0
+crunch 0
+
+1,9,11,17,25,27,33,41,43,49,57,59   kick 88
+5,13,21,29,37,45,53,61,63           snare 64
+1-64/2                              hat 44
+
+# bass: bouncing octaves
+1        pluck D2 3 88 voice=fmBass
+4        pluck D2 2 74 voice=fmBass
+7        pluck D3 2 80 voice=fmBass
+9,11     pluck A2 2 80 voice=fmBass
+13       pluck C3 2 80 voice=fmBass
+15       pluck E2 2 78 voice=fmBass
+17       pluck F2 3 88 voice=fmBass
+20       pluck F2 2 74 voice=fmBass
+23       pluck F3 2 80 voice=fmBass
+25,27    pluck C3 2 80 voice=fmBass
+29       pluck A2 2 80 voice=fmBass
+31       pluck F#2 2 78 voice=fmBass
+33       pluck G2 3 88 voice=fmBass
+36       pluck G2 2 74 voice=fmBass
+39       pluck G3 2 80 voice=fmBass
+41,43    pluck D3 2 80 voice=fmBass
+45       pluck B2 2 80 voice=fmBass
+47       pluck G#2 2 78 voice=fmBass
+49       pluck A2 3 90 voice=fmBass
+52       pluck A2 2 74 voice=fmBass
+55       pluck A3 2 80 voice=fmBass
+57,59    pluck E3 2 80 voice=fmBass
+61       pluck C#3 2 82 voice=fmBass
+63       pluck C#2 2 84 voice=fmBass
+
+# offbeat stabs
+3,11     pluck F4+A4 2 48 voice=fmKeys
+19,27    pluck C4+A4 2 48 voice=fmKeys
+35,43    pluck D4+B4 2 48 voice=fmKeys
+51,59    pluck C#4+E4 2 50 voice=fmKeys
+
+# the strut
+1    tone D5 2 72
+3    tone E5 2 70
+5    tone F5 3 74
+8    tone A5 4 78
+12   tone G5 2 72
+14   tone F5 2 70
+16   tone E5 1 68
+
+17   tone F5 3 74
+20   tone C5 2 70
+22   tone F5 2 72
+24   tone A5 3 74
+27   tone C6 4 80
+31   tone A5 2 72
+
+33   tone B5 3 80
+36   tone A5 2 72
+38   tone G5 3 74
+41   tone D5 2 70
+43   tone G5 2 72
+45   tone B5 4 80
+
+49   tone A5 3 80
+52   tone E5 2 72
+54   tone C#5 2 70
+56   tone E5 2 72
+58   tone A5 2 76
+60   tone G5 2 72
+62   tone E5 1 70
+63   tone C#5 2 72
+
+# candles
+1    pluck D6 2 30 voice=fmBell
+45   pluck D6 4 30 voice=fmBell
