@@ -1,0 +1,148 @@
+# The Four Walk Out (Gattonia ending, crew soundtrack)
+# Komorebi, 2026-12-22, Kham's 38th birthday.
+# 'THE FOUR WALK OUT OF TRUTY VI.' Four lines, one for each of them, enter one bar at a time:
+# Giuseppe (lead) bar 1, Jimmy (bells) bar 2, Bri (keys) bar 3, Sal (brass) bar 4.
+# D major, 96 bpm. Ed's title ends on A major and never gets home; this one gets home.
+# Bars 1-4 play once; bars 5-8 loop with all four walking together, A major leading back to D.
+# game: song ending
+# game: loopstart 65
+bpm 96
+bars 8
+key D major
+voice fmLead
+space 0
+crunch 0
+
+# footsteps
+1,9,17,25,33,41,49,57,65,73,81,89,97,105,113,121   kick 80
+19,23,27,31,35,39,43,47,51,55,59,63,67,71,75,79,83,87,91,95,99,103,107,111,115,119,123,127   hat 40
+37,45,53,61,69,77,85,93,101,109,117,125   snare 58
+
+# Giuseppe, bass and the walk
+1   pluck D2 2 86 voice=fmBass
+5   pluck A2 2 74 voice=fmBass
+9   pluck D3 2 74 voice=fmBass
+13   pluck A2 2 74 voice=fmBass
+17   pluck B1 2 86 voice=fmBass
+21   pluck F#2 2 74 voice=fmBass
+25   pluck B2 2 74 voice=fmBass
+29   pluck F#2 2 74 voice=fmBass
+33   pluck G1 2 86 voice=fmBass
+37   pluck D2 2 74 voice=fmBass
+41   pluck G2 2 74 voice=fmBass
+45   pluck D2 2 74 voice=fmBass
+49   pluck A1 2 86 voice=fmBass
+53   pluck E2 2 74 voice=fmBass
+57   pluck A2 2 74 voice=fmBass
+61   pluck E2 2 74 voice=fmBass
+65   pluck D2 2 86 voice=fmBass
+69   pluck A2 2 74 voice=fmBass
+73   pluck D3 2 74 voice=fmBass
+77   pluck A2 2 74 voice=fmBass
+81   pluck B1 2 86 voice=fmBass
+85   pluck F#2 2 74 voice=fmBass
+89   pluck B2 2 74 voice=fmBass
+93   pluck F#2 2 74 voice=fmBass
+97   pluck G1 2 86 voice=fmBass
+101   pluck D2 2 74 voice=fmBass
+105   pluck G2 2 74 voice=fmBass
+109   pluck D2 2 74 voice=fmBass
+113   pluck A1 2 86 voice=fmBass
+117   pluck E2 2 74 voice=fmBass
+121   pluck A2 2 74 voice=fmBass
+125   pluck E2 2 74 voice=fmBass
+
+# Giuseppe (lead)
+1   tone F#5 3 76
+5   tone A5 2 74
+7   tone F#5 2 72
+9   tone E5 3 74
+13   tone D5 3 72
+17   tone D5 3 76
+21   tone F#5 2 74
+23   tone D5 2 72
+25   tone C#5 3 74
+29   tone B4 3 72
+33   tone B4 3 76
+37   tone D5 2 74
+39   tone G5 2 76
+41   tone F#5 3 74
+45   tone E5 3 72
+49   tone E5 3 76
+53   tone A5 2 76
+55   tone G5 2 74
+57   tone F#5 2 72
+59   tone E5 2 72
+61   tone C#5 3 74
+65   tone F#5 3 76
+69   tone A5 2 74
+71   tone F#5 2 72
+73   tone E5 3 74
+77   tone D5 3 72
+81   tone D5 3 76
+85   tone F#5 2 74
+87   tone D5 2 72
+89   tone C#5 3 74
+93   tone B4 3 72
+97   tone B4 3 76
+101   tone D5 2 74
+103   tone G5 2 76
+105   tone F#5 3 74
+109   tone E5 3 72
+113   tone E5 3 76
+117   tone A5 2 76
+119   tone G5 2 74
+121   tone F#5 2 72
+123   tone E5 2 72
+125   tone C#5 3 74
+
+# Jimmy (bells, offbeat sparkle), from bar 2
+19   pluck B5 1 58 voice=fmBell
+23   pluck D6 1 58 voice=fmBell
+27   pluck F#6 1 58 voice=fmBell
+31   pluck D6 1 58 voice=fmBell
+35   pluck B5 1 58 voice=fmBell
+39   pluck D6 1 58 voice=fmBell
+43   pluck G6 1 58 voice=fmBell
+47   pluck D6 1 58 voice=fmBell
+51   pluck C#6 1 58 voice=fmBell
+55   pluck E6 1 58 voice=fmBell
+59   pluck A6 1 58 voice=fmBell
+63   pluck E6 1 58 voice=fmBell
+67   pluck A5 1 58 voice=fmBell
+71   pluck D6 1 58 voice=fmBell
+75   pluck F#6 1 58 voice=fmBell
+79   pluck D6 1 58 voice=fmBell
+83   pluck B5 1 58 voice=fmBell
+87   pluck D6 1 58 voice=fmBell
+91   pluck F#6 1 58 voice=fmBell
+95   pluck D6 1 58 voice=fmBell
+99   pluck B5 1 58 voice=fmBell
+103   pluck D6 1 58 voice=fmBell
+107   pluck G6 1 58 voice=fmBell
+111   pluck D6 1 58 voice=fmBell
+115   pluck C#6 1 58 voice=fmBell
+119   pluck E6 1 58 voice=fmBell
+123   pluck A6 1 58 voice=fmBell
+127   pluck E6 1 58 voice=fmBell
+
+# Bri (keys, held thirds), from bar 3
+33   pluck D4 6 52 voice=fmKeys
+41   pluck G4 6 52 voice=fmKeys
+49   pluck C#4 6 52 voice=fmKeys
+57   pluck E4 6 52 voice=fmKeys
+65   pluck F#4 6 52 voice=fmKeys
+73   pluck A4 6 52 voice=fmKeys
+81   pluck D4 6 52 voice=fmKeys
+89   pluck F#4 6 52 voice=fmKeys
+97   pluck D4 6 52 voice=fmKeys
+105   pluck G4 6 52 voice=fmKeys
+113   pluck C#4 6 52 voice=fmKeys
+121   pluck E4 6 52 voice=fmKeys
+
+# Sal (brass, one long tone a bar), from bar 4
+49   tone C#4 14 48 voice=fmBrass
+65   tone A3 14 48 voice=fmBrass
+81   tone D4 14 48 voice=fmBrass
+97   tone B3 14 48 voice=fmBrass
+113   tone C#4 14 48 voice=fmBrass
